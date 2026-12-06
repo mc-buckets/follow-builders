@@ -1,81 +1,71 @@
-AI Builders Digest — December 5, 2026
+AI Builders Digest — December 6, 2026
 
 *X / TWITTER*
 
-*Swyx* — AI engineer, Latent Space podcast host
-Swyx announced the new Latent Space episode "Deep Dive on Grok Bot 1.0," featuring Lauren Tan and Matt Palmer from SpaceX SI at AIE Code. The episode covers what happens when entire teams run AI bots simultaneously — bot-to-bot collaboration in Slack, the transition from "agents" to "bots," and 11,000 PRs shipped in a single month at GroqBot. Separately, Latent Space is hiring full-time reporters, producers, and researchers to cover startups, enterprise, and model/product reviews (SF preferred, US remote ok).
-• <https://x.com/swyx/status/2128724609763877013|Episode announcement>
-• <https://x.com/swyx/status/2128659841426325550|Latent Space hiring>
+*Swyx* (swyx on X) — AI engineer, Latent Space co-host, smol.ai & Cognition affiliations
 
-*Thibault Sottiaux* — Codex & ChatGPT at OpenAI
-His cryptic tweet "My dot just confirmed that the reset is done" went massively viral (10,600+ likes, 241 retweets) — suggesting something significant in motion at OpenAI Codex. He followed up quoting another post with "Actually, make it $1M." Context from the quoted tweet wasn't available, but the engagement signals this is a big moment.
-• <https://x.com/thsottiaux/status/2128395632465576043|Viral "reset" tweet>
-• <https://x.com/thsottiaux/status/2128718792188703039|"Make it $1M" follow-up>
+Swyx announced the launch of a new Forward Deployed Engineering podcast on Latent Space, calling FDE "the fastest growing tech job sector" according to Lenny Rachitsky. The debut episode features Ode (the AI services firm backed by Anthropic, Blackstone, and Goldman Sachs) sharing their full founding story — from early days as "Fractional" operating in obscurity to raising $1.5B for a ~100-person services business.
+- <https://x.com/swyx/status/2128964891298144590|Launch tweet>
 
-*Peter Yang* — AI content creator
-Yang published an essay arguing AI is disrupting media the same way it disrupted software. His key observations: creators now need to serve two audiences (humans want TL;DRs, AI agents will read 100+ pages); paywalls face a churn ceiling; and agents are coming for ad and sponsorship revenue too. His recommendation: move content up Maslow's hierarchy toward emotion and belonging — real human connection becomes _more_ valuable, not less, in a world where you can't tell humans from agents. He also flagged that Anthropic is outpacing OpenAI by 12 spots on Ramp's fastest-growing AI tools list.
-• <https://x.com/petergyang/status/2128547882261532843|AI disrupting media essay>
-• <https://x.com/petergyang/status/2128634684859097546|Anthropic vs OpenAI on Ramp>
+*Peter Yang* (petergyang on X) — AI tutorials and product guides, 110K+ newsletter subscribers
 
-*Google Labs* — Google's AI tools and experiments
-Launched *Pillowfort*, an experimental game creation canvas that turns ideas or hand-drawn sketches into playable, remixable 2D & 3D games. Credits were reset for existing users to keep them building, and a holiday-themed game challenge is now live. Available for 18+ in supported countries.
-• <https://x.com/GoogleLabs/status/2128554301614420249|Pillowfort launch>
-• <https://x.com/GoogleLabs/status/2128600927053758801|Holiday game challenge>
+Peter offered a candid look at his new AI-augmented workday: "My 'work day' now is getting my agents to start some ambitious tasks with some vague prompts and then playing a GTA 6 mission while checking in with the agents on my phone." He also pushed back on the cloud threads hype for everyday knowledge work, citing real friction: inability to stay signed into key sites, and the burden of uploading multi-GB files for content work. His take — cloud threads are great for coding, but not yet for most knowledge work.
+- <https://x.com/petergyang/status/2128920435064816074|Agents + GTA tweet> • <https://x.com/petergyang/status/2128900038587998660|Cloud threads take>
 
-*Amjad Masad* — Replit CEO
-Masad reported that Replit users are now deploying Agent on week-long projects with real success — "AI now feels like a true teammate." He also announced Replit-hosted apps now include post-quantum encryption by default.
-• <https://x.com/amasad/status/2128602747851116555|Agent for week-long projects>
-• <https://x.com/amasad/status/2128710373033619560|Post-quantum encryption default>
+*Thariq* (trq212 on X) — at OpenAI, formerly Claude Code at Anthropic
 
-*Guillermo Rauch* — Vercel CEO
-Rauch published a field guide on surviving the post-quantum cryptography transition, covering the real impact on the web, data, auth, and cryptocurrencies — and built and open-sourced a tool to check your site's post-quantum readiness. On the infrastructure side, Vercel is testing P-384 certificates on its CDN, currently scoring 96/100 on PQ readiness (the remaining 4 points require native PQC certificates that browsers and CAs are targeting for 2027). Interested parties can DM to join the beta.
-• <https://x.com/rauchg/status/2128588951602811012|Post-quantum field guide + open source tool>
-• <https://x.com/rauchg/status/2128619417483592118|P-384 certificate beta>
+Two sharp posts. First, he praised the recent wave of transparency from AI labs, noting that some of what's now public "were closely held secrets." Second, he and Swyx reflected on a recurring pattern they explore in the new Latent Space FDE episode: why so many cracked pretraining and RL leads used to be guild leaders in games — using games as proxies for achievement and systems mastery.
+- <https://x.com/trq212/status/2128935186499063961|Transparency post> • <https://x.com/trq212/status/2128900569637208571|Guild leaders post>
 
-*Aaron Levie* — Box CEO
-Levie flagged post-quantum security as an urgent enterprise priority, calling it something "every enterprise should assume is about to be a very big deal," and confirmed Box is accelerating its own transition.
-• <https://x.com/levie/status/2128393047834816869|Post-quantum urgency for enterprises>
-• <https://x.com/levie/status/2128654817367363949|Box accelerating PQ security>
+*Google Labs* (GoogleLabs on X) — Google's home for the latest AI tools and experiments
 
-*Garry Tan* — YCombinator President & CEO
-Brief posts this cycle — noted that YC Demo Day remains one of the most powerful venues for founders to close seed rounds, with "many such stories" from recent Demo Day. No major announcements.
-• <https://x.com/garrytan/status/2128558708741525776|YC Demo Day on seed rounds>
+Google Labs announced that Project Genie 4 is now available for Google AI Ultra subscribers, with AI Pro members able to join the waitlist. They also shared behind-the-scenes content from building Genie 4 in partnership with filmmakers and artists like Anand Gandhi, highlighting creative collaboration that shaped the tool.
+- <https://x.com/GoogleLabs/status/2128938416318677249|Genie availability> • <https://x.com/GoogleLabs/status/2128937977393095009|Behind-the-scenes>
 
-*Matt Turck* — FirstMark Capital VC
-Published a wide-ranging conversation with Nate Lambert covering Google's AI comeback, Anthropic's culture and safety blind spots, Dario's essay on pacing the frontier, the case for and against open-source models, and US-China AI dynamics. One notable prediction: a biology breakthrough in 2027 powered by AI. Also posted brief thoughts on a new investment in Pangram.
-• <https://x.com/mattturck/status/2128599927366300118|Google comeback & AI landscape podcast>
-• <https://x.com/mattturck/status/2128557656373895236|Pangram investment>
+*Guillermo Rauch* (rauchg on X) — Vercel CEO
 
-*Nikunj Kothari* — FPV Ventures partner
-Wrote a sharply worded post calling out how often founders misrepresent basic financial metrics — ARR that doesn't match cash collected, "18-month runway" built on optimistic contracted revenue, and "profitability" that excludes hundreds of thousands in monthly burn. His message: creative accounting might win a headline, but it costs you reputation when real due diligence hits. His DMs flooded with others sharing similar experiences. Also flagged Railway's strong showing on Ramp's list (used by 4% of tracked businesses) as genuinely impressive.
-• <https://x.com/nikunj/status/2128534336895111609|On startup metric inflation>
-• <https://x.com/nikunj/status/2128648091540865518|Railway on Ramp's list>
+Rauch flagged that Vercel AI Gateway is now offering free tokens — US inference from a major lab, though not zero data retention.
+- <https://x.com/rauchg/status/2129060506384380266|Free tokens post>
 
-*Aditya Agarwal* — SPC General Partner
-Congratulated Baseten on its latest funding round, noting the company started at SPC in 2019 when BERT and GPT-2 "still felt like toy demos." His take: "Inference is going to be the biggest market ever created."
-• <https://x.com/adityaag/status/2128541316476772715|Baseten funding & inference market>
+*Aaron Levie* (levie on X) — Box CEO
 
-*Claude* — Anthropic's AI assistant
-Two significant product announcements: Personal Finance in Claude rolled out to 100% of US Pro, Max, and Ultra users in beta. And Claude is now available on Apple Watch — start a voice conversation or continue a recent one from your wrist.
-• <https://x.com/claudeai/status/2128554320027066723|Personal Finance in Claude beta>
-• <https://x.com/claudeai/status/2128507514912407674|Claude on Apple Watch>
+A sharp macro take on the agent-era competitive landscape: companies starting today that design workflows with agents as the central driver of productivity have a structural advantage over incumbents. "This today lets 10 person companies increasingly act like 100 person companies. And 1,000 person companies eventually will operate with the output of 10,000 person companies." Levie predicts this will reshape competitive dynamics industry-by-industry, with new startups undercutting legacy players on price, quality, or both.
+- <https://x.com/levie/status/2129092696388354389|Full post>
 
+*Garry Tan* (garrytan on X) — President & CEO, Y Combinator
+
+Shared a milestone: a YC company hit $80M ARR in just 7 months — 3 cofounders running a fleet of agents. Tan flagged it as a signal that "a new era of scale through agentmaxxing is now here."
+- <https://x.com/garrytan/status/2128996104624832709|Post>
+
+*Matt Turck* (mattturck on X) — VC at FirstMark Capital, MAD Podcast host
+
+Announced the launch of Temporary Ventures.
+- <https://x.com/mattturck/status/2128970909243330820|Post>
+
+*Nikunj Kothari* (nikunj on X) — Partner at FPV Ventures, seed/Series A investor
+
+A reflective post on how he does his best investing work: all four of his lead investments in the past two years were forged over long walks or drives — a 3-hour walk in Golden Gate Park, a 2-hour drive to Tracy to experience a product, an overnight flight to NY, and a 90-minute argument-turned-conviction on the Embarcadero. His point: "The best partnerships are forged over time. There is simply no substitute to deeply understanding the person, the business and the market."
+- <https://x.com/nikunj/status/2129012237709004931|Full post>
+
+*Dan Shipper* (danshipper on X) — CEO at Every
+
+Two substantive posts. First: a recommendation to use DSPy for anyone still rewriting prompts by hand every model cycle — give it examples and a scoring function and it writes the prompts for you, with a full guide linked from Every's head of evals. Second: a preview of a conversation with Basecamp/37signals co-founder Jason Fried on how AI is reshaping SaaS. Key stats: 37signals rebuilt HEY as six native apps simultaneously in ~10 weeks (vs. a year before). Fried's contrarian view — "it's a lot harder to merge onto the highway these days" for new software companies, and the SaaSpocalypse narrative is "too broad a term" because price point and group software complexity still matter.
+- <https://x.com/danshipper/status/2128932460205388143|DSPy post> • <https://x.com/danshipper/status/2128905274945872095|Jason Fried episode preview>
+
+No notable posts from: Nan Yu, Zara Zhang (event promotion only), Aditya Agarwal (no context in tweet).
 
 *PODCASTS*
 
-*Latent Space — Deep Dive on Grok Bot 1.0*
+*Latent Space — Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly*
 
-_The Takeaway:_ When your whole team has a bot and those bots can coordinate with each other in Slack, you stop thinking about AI tools and start thinking about AI coworkers.
+_The Takeaway:_ The biggest AI opportunity right now may not be a product — it may be a services business built on top of foundation models, and the team that proves it raised $1.5B to do so.
 
-Lauren Tan and Matt Palmer, engineers at SpaceX SI (formerly Cursor), sat down at AIE Code to unpack GroqBot 1.0 — a release bundling multiplayer bots, Slack/Teams integration, proactive meeting attendance, and expanded computer use. The conversation is less a feature walkthrough and more a window into how two of the product's heaviest users actually think about personal AI agents.
+Eddie Siegel and Hugh Wimberly, co-founders of Ode (formerly Fractional), are serial entrepreneurs who built their reputations in product companies before betting everything on AI-powered professional services. Their origin story is counterintuitive: they deliberately walked away from product ideas — horizontal platforms, vertical healthcare tools — because incumbents had the data, distribution, and domain knowledge. What they found instead was that a small team with the right technology and genuine execution ability could have "a billion-dollar impact on a company in ones of months."
 
-The most underrated power move, per both: _connectors_. Connect your bot to everything — email, calendar, Slack, bank account — so it can pull context proactively instead of waiting for you to copy-paste. Lauren runs 10–15 bots that coordinate with each other; she described bots that surface things she missed in a meeting she couldn't attend and hand that context to her Cursor cloud agents. Matt's #1 practical tip is a one-sentence "In Your Own Words" skill: *"The bottleneck has really become intent. Does the agent actually understand what you said, and is it building the right thing?"* Having the agent repeat your request back before running for hours prevents compounding misunderstandings.
+That realization led them to Anthropic, which was looking for a best-in-class AI services partner. As Eddie put it: "We think we're living in a moment now where you can actually build a trillion-dollar services business." Anthropic, Blackstone, Hellman & Friedman, and Goldman Sachs agreed — backing Ode with $1.5B for a ~100-person firm.
 
-A less-obvious insight on skills: having too many (~100 is a practical ceiling) starts polluting the agent's context window in non-obvious ways — the existence of one skill can interfere with another even when they're unrelated. Lauren's PStack addresses this with a `disable_model_invocation` front-matter flag so most skills are opt-in, not ambient. Her prediction: as models improve, PStack will shrink and eventually disappear — its principles absorbed directly into model behavior. Skills are a temporary bug fix for what models don't yet do by default.
+The episode also covers why so many elite AI researchers were once top-ranked gamers and guild leaders — using games as training grounds for strategic systems thinking, coordination under pressure, and the drive to master complex environments. It's the same skill set that makes a great forward deployed engineer.
 
-On personal use beyond coding: managing family calendars, tracking a small coffee shop's invoices, running a family newsletter. *"If I didn't have this thing for like a week, I'd be cooked."*
-
-<https://www.youtube.com/watch?v=v5IJwVnTxzg|Watch on YouTube>
-
+<https://www.youtube.com/watch?v=KpqDOP3YoTo>
 
 Generated through the Follow Builders skill: https://github.com/mc-buckets/follow-builders
