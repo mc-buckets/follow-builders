@@ -1,58 +1,81 @@
-AI Builders Digest — December 08, 2026
+AI Builders Digest — December 9, 2026
 
 *X / TWITTER*
 
-*Swyx* (AI engineer, smol.ai / Latent Space) posted a new talk: "The Case for AI Systems Engineering," arguing that AI Engineering needs a systems approach the way ML Engineering has built up real credibility over time. He calls out the vague claims ("Software is solved," "Taste is the bottleneck," "Introducing NewModel") as "fundamentally unserious" and pushes for more rigor. He livestreamed the talk at the AI.Engineer Sydney conference. <https://x.com/swyx/status/2129719320594812968|View tweet>
+*Swyx* (AI researcher; affiliations include smol.ai, Cognition, Latent Space)
 
-He also shared something in Chinese (looks like a translated post or article), and a photo from an Aussie McDonald's with impressively reliable wifi. <https://x.com/swyx/status/2129799456371687777|View tweet> <https://x.com/swyx/status/2129546502762860847|View tweet>
+Swyx flagged that Codex quietly stopped publishing daily growth numbers at some point — and nobody seemed to notice or care. Meanwhile, Antigravity is now reporting 5 million users, roughly where Codex was back in May. A quiet but pointed observation about how fast the coding tool landscape has shifted.
+<https://x.com/swyx/status/2130149628951793938|Tweet on Codex vs Antigravity>
 
-*Peter Yang* (AI tutorials creator, petergyang.com) shared a sharp quote from an interview with the CEO of Spawn: when asked if spending $3M/month on tokens worried them, he said they track ROI on every token more precisely than human labor — and their bigger fear is *not* spending enough and missing the opportunity to be first with superhuman AI games. <https://x.com/petergyang/status/2129742732054921540|View tweet>
+*Josh Woodward* (VP at Google Labs, Gemini App, Google AI Studio)
 
-His other posts were off-topic (NYC subway policy frustration, GTA 6).
+Josh announced two new products from Google Labs. Pomelli now generates multi-scene promo videos, highlight reels, and hands-on product demo clips directly from your camera roll — targeted at small businesses where editing has been the bottleneck, not the footage. Pillowfort is a creative tool centered on remixing: start from scratch or grab an existing meme, video, or game, hit Remix, and spin it into something new. He also teased that Neon has "unlocked a new era of coding" with Easter eggs.
+- <https://x.com/joshwoodward/status/2130022205451026576|Pomelli video formats>
+- <https://x.com/joshwoodward/status/2130138895178506438|Pillowfort remix>
+- <https://x.com/joshwoodward/status/2129985085416042684|Neon and coding>
 
-*Amjad Masad* (CEO, Replit) linked to a piece on "Self-Improving Software" — Replit's thesis that software will increasingly write and improve itself. <https://x.com/amasad/status/2129777539749122390|View tweet>
+*Peter Yang* (Practical AI tutorials and interviews creator)
 
-He also welcomed the Anything community to Replit, announcing that Replit has acquired Anything's users. <https://x.com/amasad/status/2129772254515143085|View tweet>
+Peter shared a clip from his interview with the Spawn CEO, who made the case that agents can now do roughly 1,000 people's worth of work. The Spawn CEO started the company in 2024 believing it was possible to IPO with fewer than 20 employees — and says that view has only gotten more extreme since: "If anything, I think it's fewer people."
+<https://x.com/petergyang/status/2130105107627102466|Spawn CEO on agents and lean teams>
 
-*Guillermo Rauch* (CEO, Vercel) pushed back on the "local vs remote agents" framing, arguing it's a false dichotomy. Vercel Board lets agents coordinate work across local, cloud, and hybrid environments — model and harness agnostic. His framing: "There will never be *one* agent, model, or factory. Ride the wave." <https://x.com/rauchg/status/2129681590657888542|View tweet>
+*Google Labs* (Google's home for AI tools and experiments)
 
-He also predicted that the proliferation of superintelligent agents will create abundance and free up human time, though the take veered into personal territory. <https://x.com/rauchg/status/2129643931940147708|View tweet>
+Google Labs announced three new video formats for Pomelli: multi-scene promo videos, highlight reels, and hands-on product demos — all generated from your existing camera roll photos and phone clips.
+<https://x.com/GoogleLabs/status/2129999575306187070|Pomelli new video formats>
 
-*Aaron Levie* (CEO, Box) made a sharp case for the enterprise AI implementation gap. His argument: most enterprises still think of AI as a chat tool, not a system for automating work — and the difference in how you implement those two approaches is massive. Few organizations have people who can fuse technology with process redesign. Even rarer: keeping up with AI's compounding pace means constantly re-evaluating what didn't work before, and re-implementing what does work to squeeze more out. He sees a huge opportunity for implementation firms and "FDEs" (field deployment engineers) who can help enterprises rewire for AI. <https://x.com/levie/status/2129770794431746428|View tweet>
+*Amjad Masad* (Replit CEO)
 
-*Garry Tan* (President & CEO, Y Combinator) posted about reforming the University of California system's college admissions, criticizing virtue signaling without real outcomes. His other post was a one-liner link with no context. <https://x.com/garrytan/status/2129650315402289607|View tweet>
+Replit CEO Amjad Masad shared a moment of historical resonance: in 1956, the year AI was established as a field, its first major application was an automated theorem prover. Bertrand Russell — who spent a decade working on Principia Mathematica — loved it and predicted machines would eventually handle all deductive logic. Masad's coda: "It only took 70 years." He also celebrated that "Enterprise Vibe Coding with Replit" hit #1 on Japan's business bestseller list.
+- <https://x.com/amasad/status/2129955003079250084|On AI and the 1956 theorem prover>
+- <https://x.com/amasad/status/2130021644710396273|Enterprise Vibe Coding bestseller in Japan>
 
-*Matt Turck* (VC, FirstMark Capital) posted a meme about non-AI founders at VC events — no substantive tech content. <https://x.com/mattturck/status/2129641116244775281|View tweet>
+*Guillermo Rauch* (Vercel CEO)
 
-*Zara Zhang* (builder, Harvard '17) shared a nuanced take on AI video tools: she doesn't want AI to *generate* video (it looks fake), she wants AI to *enhance* her real footage — fix her hair on bad hair days, improve lighting and background without a pro studio. And specifically not an avatar — she wants to remain herself. A product gap worth noting. <https://x.com/zarazhangrui/status/2129636669037199598|View tweet>
+Vercel CEO Guillermo Rauch dropped three notable data points in quick succession: (1) Vercel is now adding more deployments every 3 months than it did in its entire first 10 years combined, (2) Vercel Sandbox can now stream VTA6 at 120fps, and (3) he scrapped a planned "request for startups" post about agents building autonomous companies — because they're already here.
+- <https://x.com/rauchg/status/2129983256737259716|Vercel deployment growth>
+- <https://x.com/rauchg/status/2130002505111400901|Vercel Sandbox VTA6 streaming>
+- <https://x.com/rauchg/status/2130009338416951585|Agents building autonomous companies>
 
-*Nikunj Kothari* (partner, FPV Ventures) built and open-sourced *Nock*, a fully local pitch deck reviewer that uses Neon, Astra, and Fable to give human-like feedback on decks and memos. He graded a lot of outputs over two weeks, had the models critique each other, and is now sharing it with early founders. Worth trying if you're in fundraising mode. <https://x.com/nikunj/status/2129725398141542786|View tweet>
+*Aaron Levie* (Box CEO)
 
-He also shared a framework for staying sane as a builder: every 3–6 months when a new model drops, you panic, then you use it and find the edges it can't handle, then you realize your customers still need you, then you print. The key caveat — your ambition has to keep rising so you're always ahead of what models can do alone. <https://x.com/nikunj/status/2129637345133732263|View tweet>
+Box CEO Aaron Levie made the case that knowledge management — historically one of enterprise IT's most thankless categories — is about to become critical infrastructure. His argument: agents need context at machine speed and infinite scale, so the ROI on organizing enterprise information has jumped dramatically. Projects that once saved employees an hour a day now determine whether your agents succeed or fail entirely. He sees this as a large open problem for companies of all sizes, and a major opportunity for anyone who can build it.
+<https://x.com/levie/status/2130181274728046692|Levie on knowledge management and agents>
 
-*Sam Altman* (CEO, OpenAI) made the case that ChatGPT Plus pays for itself: ask your Dot to find unused subscriptions to cancel, eligible refunds, and ways to lower your bills — and you'll likely save more than the $20/month. <https://x.com/sama/status/2129644484980085159|View tweet>
+*Ryo Lu* (Designer at Build, prev Notion, Stripe)
+
+Ryo launched ryOS — a high-density OS-style UI — on the App Store for iPhone, iPad, and iPhone Duo. He also appeared on a Taiwanese podcast sharing his life story, the role of a hot pot dinner in bringing him to Taipei, and the choice he sees defining this moment: use software to replace humans, or unlock a new renaissance.
+- <https://x.com/ryolu_/status/2129983077518922230|ryOS on App Store>
+- <https://x.com/ryolu_/status/2129929845006303729|Taiwanese podcast appearance>
+
+*Garry Tan* (Y Combinator President & CEO)
+
+YC President & CEO Garry Tan posted a simple but punchy framing: "AI means if you can talk, you can build." He also flagged real-world AI benefits now showing up in healthcare, calling it "just scratching the surface."
+- <https://x.com/garrytan/status/2130125584378528197|If you can talk, you can build>
+- <https://x.com/garrytan/status/2129937329930518559|AI in healthcare>
+
+*Nikunj Kothari* (Partner at FPV Ventures)
+
+FPV Ventures partner Nikunj Kothari wrote a reflective post on the bifurcated AI moment we're living in. On one side: coders, mathematicians, and specialists who spent 5–10 years honing a craft that AI is now replicating — feeling loss, apathy, an existential "what was I doing?" On the other: product people, salespeople, surgeons, grandmas — anyone with agency and distribution who can suddenly build what used to require a team. His conclusion: nobody "wins" outright; abstraction levels keep rising, and the right frame is "us AND AI." He also noted a fun real-world observation: having two overlapping calendar events caused five different AI agents (Muse, Instinct, Wabi, Dots, Poke, and Grok Bot) to simultaneously panic.
+- <https://x.com/nikunj/status/2130134221817802837|On the bifurcated AI world>
+- <https://x.com/nikunj/status/2129951697485328598|Agents panicking over overlapping calendar events>
 
 *PODCASTS*
 
-*Latent Space — NeurIPS 2026 Preview: alphaXiv's Top 100 Papers of 2026*
-<https://www.youtube.com/watch?v=w-qJVSKI0zk|Watch on YouTube>
+*Latent Space — 🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs*
 
-*The Takeaway:* Pre-training is quietly making a comeback, agents can now write competitive GPU kernels, and the most influential 2026 AI papers weren't the most expensive ones to run.
+*The Takeaway:* Personalized medicine is stuck at "Ferrari scale" — roughly 20,000 CAR-T therapies produced globally per year — and GMP-compliant robotics may be the only viable path to changing that.
 
-The Latent Space team sits down with the alphaXiv co-founders (Rehan, Lino, Daniel, and Vibha) ahead of NeurIPS 2026 in Sydney. AlphaXiv is a research discovery platform built on top of arXiv, and they've compiled a top 100 papers list based on a mix of readership data and researcher curation — a valuable signal filter at a time when arXiv hit 40,000 submissions in October alone.
+Fred Parietti is the co-founder and CEO of Multiply Labs, a company building robotic systems for manufacturing advanced biological therapies: CAR-T cell therapies, viral vectors, antibodies. Not drug discovery — the manufacturing step that happens after a drug is proven, before it reaches patients, and that currently requires armies of scientists working in sterile clean rooms.
 
-Key themes from the top papers of 2026:
+The core insight: manufacturing automation is fundamentally different from lab automation. When a drug is ready for manufacturing, the process is frozen by FDA regulation. You can't swap reagents, change instruments, or modify steps without re-validating everything. Fred calls this his guiding motto: "Never mess with biology." But it's actually a gift for robotics — instead of automating thousands of random lab instruments, you automate the 20 that matter, then teach robots those fixed processes once.
 
-- *Agents & reliability* — Recursive Language Models (RLMs) is the standout. The core insight: treat context windows as external variables, spawn nested sub-agents recursively, and you unlock a new paradigm for scaling test-time compute. Claude Code's dynamic workflows were directly inspired by RLMs.
+The scale of the problem is striking: a single CAR-T therapy costs $400,000–500,000 per patient, with manufacturing alone running $100,000–300,000. Making it requires 5,000–6,000 precise tasks over two weeks, all in a sterile environment where a single contaminating bacterium ruins the entire batch. As Fred puts it: "Right now you have pretty much the same likelihood worldwide of getting a Ferrari as you have to get a life-saving cell therapy — and they cost about the same."
 
-- *Reasoning & post-training* — SFT (supervised fine-tuning) works better than expected; multiple papers analyzed *why* RL and SFT work rather than just producing new GRPO variants. "Fine-tuning with sampling" was a favorite. Weights-based programming (models editing their own weights) also went viral and spawned follow-up papers within days.
+Multiply's robots learn by watching video demonstrations — not teleoperation (which he calls "very 2025"). The latest physical AI techniques have brought required examples down from 100–1,000 repetitions to just 1–10. Wheeled humanoids from Almond Robotics (seed-stage, US-made, delivery in 9 days) handle loading and unloading outside the clean rooms. Fred's contrarian take on humanoid legs: useless in factories. No stairs, no need. Just give him two arms, wheels, and a telescoping z-axis.
 
-- *Architectures* — Loop transformers (transformers with recurrence) are strong on reasoning tasks. The team's view: the impact of architecture on target metrics is "very underrated," and there's no one-size-fits-all.
+The company just closed a $75M Series B, primarily for supply chain scaling in Europe — the only manufacturing ecosystem he sees as both technically capable and geopolitically safe right now.
 
-- *Interpretability & safety* — Multi-agent safety is emerging. A paper called "Mind Viruses" looked at why thousands of agents working together can go misaligned — a preview of a bigger research wave coming in 2027.
+<https://www.youtube.com/watch?v=Ra9R_egIXLQ|Watch on YouTube>
 
-- *Open models & diffusion/flow models, robotics, world models* — All active areas, though not covered in this episode's depth.
-
-Looking ahead to 2027: expect more research on multi-agent swarm scaling laws (what happens at 100 agents vs. 1,000 vs. 10,000?), and continued architecture innovation as frontier compute costs push academics toward cheaper, higher-leverage contributions.
-
-AlphaXiv is building social discovery features (profile pages for Karpathy, LeCun, Stoica), video explainers, and weekly "slop summary" breakdowns — worth bookmarking for staying current on research.
+Generated through the Follow Builders skill: https://github.com/mc-buckets/follow-builders
