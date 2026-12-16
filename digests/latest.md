@@ -1,57 +1,76 @@
-*AI Builders Digest — December 15, 2026*
-
+AI Builders Digest — December 16, 2026
 
 *X / TWITTER*
 
-*OpenAI CEO Sam Altman* hyped GPT-6.3 Astra in a widely-shared post: "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad." The post drew 17k+ likes. https://x.com/sama/status/2131870791688175710
+*Swyx* (swyx on X — affiliated with smol.ai, Cognition, Temporal, AI Engineer)
+Swyx reflected on his book _Coding Career Handbook_, written six years ago, noting it accidentally became "the perfect book about what still remains if you assume coding is solved." As AI takes over more of the technical execution, the interpersonal and strategic skills the book covers matter more than ever. The book and audiobook are entirely free and human-written online, with print versions at cost on Amazon.
+- <https://x.com/swyx/status/2132179190464340183|Coding Career Handbook is free online — and more relevant than ever>
+- <https://x.com/swyx/status/2132243492831424561|On the "How to Create Luck" chapter>
 
-*OpenAI's Thibault Sottiaux* (Codex & ChatGPT) announced he's handing out 500 free month-of-Pro codes for GPT-6.3 Astra to anyone with FOMO — the offer drew 6,400+ likes and 4,000+ replies. He also demoed Astra autonomously browsing a thread, picking 10 standout examples, and editing them into a highlight reel with music. https://x.com/thsottiaux/status/2131982894872789205
+*Thibault Sottiaux, OpenAI Codex & ChatGPT* (thsottiaux on X)
+Sottiaux ran a second round of Codex access code giveaways — 500 codes via DMs, this time with DMs fully open after the first round wasn't fair. He also shared a thread of fun and creative things people said and tried to get codes.
+- <https://x.com/thsottiaux/status/2132339476580172101|500 Codex codes giveaway, round 2>
+- <https://x.com/thsottiaux/status/2132270030339580035|Funny things people said trying to get codes>
 
-*Box CEO Aaron Levie* made a broad prediction about AI acceleration: because we've spent decades building digital tools for knowledge work, and because agents can now write code and use computers effectively, "the leverage you're seeing in software engineering will flow into gaming, film production, manufacturing, robotics, life sciences, finance, and many other fields." https://x.com/levie/status/2131805294619676965
+*Peter Yang* (petergyang on X — AI tutorials and interviews for busy professionals)
+Yang shared a sharp quote from Linear CEO Karri Saarinen on the disorientation of agent workflows: _"People are running a lot of agents, but at the end of the day they feel confused and wonder, 'What did I actually accomplish?'"_ Saarinen's solution is a "workbench" that ties context, agent work, and user feedback into one place. Yang also experimented with GPT-6.3 Astra Ultra in persistent mode, recreating four shots from the GTA 6 trailer — using only 3% of his Pro limit.
+- <https://x.com/petergyang/status/2132279447936254228|Linear CEO on agent clarity and the workbench concept>
+- <https://x.com/petergyang/status/2132254033054498842|GTA 6 trailer recreation with Astra Ultra>
 
-*YC President & CEO Garry Tan* on Astra 6.3: "Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6." He also noted: "The model itself is just the core engine of superintelligence. There is still magic in wiring up the mechanisms around it." https://x.com/garrytan/status/2131933774892118036
+*Thariq, OpenAI* (trq212 on X — formerly Claude Code at Anthropic)
+Thariq is vibecoding live with Codex while streaming — and plans to build a "streamer mode" directly into Codex (a tweet that went viral with 6,500+ likes). He's also leaning into the irony of an "anti-vibe coding vibecoding club."
+- <https://x.com/trq212/status/2132281813284602212|Streamer mode coming to Codex>
+- <https://x.com/trq212/status/2132287860523118694|Anti-vibe coding vibecoding club>
 
-*Every CEO Dan Shipper* shared a visual breakdown of GPT-6.3 Astra's Persistent mode — showing the same task (rewriting a vibe-coded slop codebase) at high vs. xhigh vs. persistent effort levels. https://x.com/danshipper/status/2131880392089075846
+*Amjad Masad, Replit CEO* (amasad on X)
+Masad wrote an op-ed in Semafor arguing that AI is fundamentally reshaping software economics — especially in critical infrastructure where modernization was previously too expensive. His thesis: AI is tilting the balance of power toward cyber defenders, enabling an era of "self-healing" software.
+- <https://x.com/amasad/status/2132195021084610570|AI and self-healing software — Semafor op-ed>
 
-*FPV Ventures partner Nikunj Kothari* came home after 18 months and immediately put the latest AI models to work at his parents' house. In one hour: spotted a dead ethernet cable and boosted internet 3x, improved the UI of two TVs, and built a custom security camera app superior to what a consultant had installed — all triggered by a single natural-language prompt. https://x.com/nikunj/status/2131728344714772732
+*Guillermo Rauch, Vercel CEO* (rauchg on X)
+Rauch made a sharp case that we're in "the true birth of software engineering" — where people who've never touched code are building remarkable things by focusing on end-user experience. He pushed back on experts who gatekeep: _"If you know absolutely nothing about what happened in the past 50 years, don't feel timid or diminished. Focus on shipping."_ He also praised X's auto-translate feature for surfacing exceptional content from Japanese and Chinese creators he would have otherwise missed.
+- <https://x.com/rauchg/status/2132198167341109454|True birth of software engineering>
+- <https://x.com/rauchg/status/2132268668138688620|X auto-translate bringing the world together>
 
-*Google Labs VP Josh Woodward* (Gemini, Google AI Studio) shared that users have collectively spawned 500 million bananas on the Google home screen — a fun engagement stat for a Gemini feature, and he teased that the cleanup mechanic hasn't been publicly figured out yet. https://x.com/joshwoodward/status/2131796260906803644
+*Aaron Levie, Box CEO* (levie on X)
+Levie made the case that creative industries — gaming, animation, film, architecture — are on the verge of massive AI-driven transformation. Key predictions: quality will go up 10x with almost no extra cost; indie producers gain major leverage (projects that once needed 100 people may now need a few); many niche ideas that couldn't be explored before will now get made. His most memorable line: _"Experts with taste will always still get ahead the most. There will be tons of slop, but most of that will go away once the novelty subsides."_
+- <https://x.com/levie/status/2132346105824502059|AI transformation of creative industries>
 
-*Swyx* (affiliated with smol_ai, Cognition, Latent Space Pod) flagged a search component from browser engineer Bramus: "anyone building any app with search at all should drop in @bramus' [instant search] component immediately." The post hit 529 likes. https://x.com/swyx/status/2131660072971342019
+*Garry Tan, YC President & CEO* (garrytan on X)
+Tan pushed back on "moats are dead" thinking: _"You still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files. Your own deterministic tests for agent output."_ He's advocating builders create their own gstack (a personal AI tool stack) and use gbrain — available hosted or self-hosted open source.
+- <https://x.com/garrytan/status/2132175412239483178|You still have moats>
 
-*Ryo Lu* (designer of Cursor, prev Notion & Stripe) built a real-time WebGPU rain and sunset simulation of Sun Moon Lake, Taiwan — created with GPT-6.3 Astra and running live in a browser. https://x.com/ryolu_/status/2131953317786083708
+*Zara Zhang* (zarazhangrui on X)
+Zhang flagged a striking data point from Harvard Magazine: CS majors dropped 25% between 2025 and 2026, while philosophy majors are growing — an early signal of how AI is reshaping what students see as worth studying.
+- <https://x.com/zarazhangrui/status/2132319249083588905|Harvard CS enrollment dropping 25%>
 
-*Practical AI creator Peter Yang* shared a detailed 7-point GTA 6 review after 70 hours of play. His standout take: "I don't think any AI is capable of generating anything close to this without human guidance." He also put GPT-6.3 Astra and Gemini 4 Neon head-to-head on a satirical essay about AI influencers — with a video breakdown of the results. https://x.com/petergyang/status/2131891791440019772
+*Nikunj Kothari, FPV Ventures partner* (nikunj on X)
+Kothari made a macro prediction: 2027 will be the year tokens start rewriting every fundamental building block of technical architecture created by humans — while simultaneously burning tokens to protect companies from bad actors as a stop-gap measure. He thinks markets understand this shift but haven't fully priced it in.
+- <https://x.com/nikunj/status/2132287124024303811|2027 and the token economy>
 
-*SPC General Partner Aditya Agarwal* (ex-CTO of Dropbox) shared a report on AI model adoption with a punchy takeaway: "Open Models get used, Closed Models get paid." https://x.com/adityaag/status/2131796031075680326
+*Dan Shipper, Every CEO* (danshipper on X)
+No notable posts this cycle.
 
-*OpenAI's Thariq* (prev Claude Code at Anthropic) expressed a simple but resonant idea: more short-form games — 30–60 minutes, priced around $5. The post hit 1,900+ likes. https://x.com/trq212/status/2131839966821163019
-
-*FirstMark Capital VC Matt Turck* (host of the MAD Podcast) went self-deprecating: "Years of hot takes on X only to get mogged in one day by an account named Dario Amodei's Horse." https://x.com/mattturck/status/2131861031291125829
-
-*Meta Sr. Director of AI Madhu Guru* (prev led Gemini, Veo, Nano Banana at Google) shared a relatable parenting moment: formalized his toddler's arguments in Lean (a formal proof language) and presented her with mathematically verified proofs. She still didn't get it. https://x.com/realmadhuguru/status/2131799173200855454
+*Nan Yu, OpenAI Codex* (thenanyu on X — formerly Linear)
+No notable posts this cycle.
 
 
 *PODCASTS*
 
-*No Priors — How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI*
-https://www.youtube.com/watch?v=K-7ml6dpVJo
+*AI & I by Every — Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried*
 
-*The Takeaway:* AI agents aren't replacing software engineers — they're making everyone a builder, and the messy middle of cybersecurity is the most urgent near-term threat.
+*The Takeaway:* In the AI era, the biggest competitive advantage isn't speed of shipping — it's the discipline to _not_ ship everything you can.
 
-Scott Wu, cofounder and CEO of Cognition (makers of Devin, the AI software engineer), hit $1.3B in annual revenue run rate less than two years after their first dollar of revenue. But the more interesting story is how he thinks about where this is all going.
+Jason Fried, CEO of 37signals (Basecamp, Hay), was famously skeptical of AI for coding just a year ago. His CTO DHH said using it made competence leak from his fingers. That's completely changed. Fried now builds personal projects solo using Claude over a weekend — including a writing tool called Right On that he'd wanted to build for a decade but could never justify pulling engineers for. At 37signals, Hay's entire backend was rewritten in weeks; six native apps across six platforms are being built simultaneously, a feat that would have taken a year or more before.
 
-On the "SaaS apocalypse" narrative — that AI will let companies build everything in-house and kill software vendors — Wu is skeptical. A team of thousands may have sunk 20 million hours into a product; even a 10x AI speedup doesn't make it worth rebuilding from scratch. What is changing: the switching costs and change management friction that kept companies locked into mediocre software are eroding fast. The best software is finally becoming the software people actually use.
+But Fried's most interesting thinking is about what _doesn't_ change. With AI, everyone on the team can now build — including support staff submitting their first PRs. The danger, he says, is "suburban sprawl": a product where everything kind of works but nothing feels alive or intentional. _"You almost get suburban sprawl in your product. And you got to be careful of that too."_
 
-On employment, Wu invokes the year 2000, when fewer than a million software engineers existed worldwide. We now have 35 million — not because software got harder, but because we built so much more of it. He expects the same dynamic to hold.
+His answer is what he calls discernment — a heightened sense of editing. The old Shape Up methodology of pitching ideas before building them is shifting toward a demo culture: _"Just go make it, and then we can look at it together."_ Exploration that used to take six weeks now takes six days. But someone still has to decide what stays.
 
-On cybersecurity, Wu is unusually direct: "Unless things change quite drastically, I think there will be major breaches at Fortune 100 companies." Every hacker now has the equivalent of nation-state capabilities from two years ago. But he's ultimately optimistic — in a world where both offense and defense are AI-powered, defense wins if executed correctly, because correct code is a real, achievable thing.
+On the so-called SaaSppocalypse, Fried is skeptical of the panic. Affordable, trusted products with strong customer relationships are well-protected — people won't abandon $80/month software to maintain their own stack. Where he sees real danger: launching _new_ general-purpose SaaS from scratch. _"My career couldn't happen today."_ What survives, he argues, is group software — tools that act like a constitution, encoding how a team agrees to work together.
 
-On "intelligence saturation": not everything scales infinitely with smarter models, and 2027–2028 will force a reckoning with what actually does. Fields like high-frequency trading and drug discovery may still have massive headroom; boilerplate coding largely does not. The more interesting bottleneck is change management — most large organizations are still operating at under 10% of where they could be with AI, not because the models aren't good enough, but because outcome delivery is hard to demonstrate at scale.
+His most human note: he's less focused on where AI will be in a year than on whether he still likes showing up to work. _"Just because something is more powerful doesn't mean that it's enjoyable."_
 
-His boldest prediction: by end of 2027, the most valuable company in the world will be an AI lab.
-
-_"I firmly believe that someday Devin will replace me as CEO. Someday, we will get to see what it's like to truly run a company perfectly — every single strategic decision, you just made the exact right one."_
+<https://www.youtube.com/watch?v=8EVMh017XPk|Watch on YouTube>
 
 
 Generated through the Follow Builders skill: https://github.com/mc-buckets/follow-builders
