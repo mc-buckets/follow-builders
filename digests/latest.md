@@ -1,74 +1,110 @@
-*AI Builders Digest — December 18, 2026*
-
+*AI Builders Digest — December 19, 2026*
 
 *X / TWITTER*
 
-*Boris Cherny* (engineer, Anthropic / Claude team)
-Coined a term worth stealing: *Tech Credit* — the opposite of tech debt. As models accelerate, engineers are increasingly deferring features to "a future model that will do it better," rather than building them now. "Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of." He also floated "tech deflation" as a parallel framing.
-<https://x.com/bcherny/status/2133385146942529738|Tech Credit thread> • <https://x.com/bcherny/status/2133392876956704898|Tech deflation>
+*Claude AI (Anthropic)*
+Anthropic's Claude account dropped multiple product updates yesterday. The biggest: companies building on the Claude Platform can now offer customers *zero data retention (ZDR)* with Enterprise Frontier Safeguards, now in public beta.
+https://x.com/claudeai/status/2133640163351777650
 
-*Sam Altman* (CEO, OpenAI)
-Flexing Astra 6.3: "We were promised flying cars, so we made 6.3 Astra which can make you a mini flying car from a 140 character prompt. (And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)" Two tweets, one very good bit.
-<https://x.com/sama/status/2133338112294302061|Flying car tweet> • <https://x.com/sama/status/2133338224638742597|Follow-up>
+Claude also launched *live translation* in beta — share your phone with someone who speaks a different language and Claude translates the conversation out loud in real time. Available on iPhone and Android for Pro, Max, and Ultra plans.
+https://x.com/claudeai/status/2133624242889687348
 
-*Josh Woodward* (VP, Google Labs / Gemini / Google AI Studio)
-Two big updates: Gemini agents can now be set as the system default — users demanded it within 24 hours of launch and it shipped the same day. Separately, NotebookLM's Audio Overviews got a major upgrade with "Immersive Audio" — now supports music, sound effects, and up to 10 configurable hosts with defined roles. Rolling out to Pro/Ultra users on mobile and web now.
-<https://x.com/joshwoodward/status/2133435077417943283|Gemini agent set as default> • <https://x.com/joshwoodward/status/2133262953063534669|Immersive Audio Overviews>
+Voice mode expanded to 50 languages for speaking, with dictation support in 60 — including Arabic, Tagalog, Tamil, Thai, and Urdu.
+https://x.com/claudeai/status/2133624245741580689
 
-*Amjad Masad* (CEO, Replit)
-Replit acquired the Cline team — the VS Code coding agent that pioneered agentic coding in the open. Masad credits them for showing "what coding agents could do" in public. Replit also just shipped Code Reviews for agents.
-<https://x.com/amasad/status/2133238550019653859|Welcoming Cline to Replit> • <https://x.com/amasad/status/2133349175890940399|Code Reviews>
+*Box CEO Aaron Levie*
+Levie made a counterintuitive argument: for many hard technical projects, it's smarter to wait for AI to get better than to start them now. A large data or ERP migration started a year ago would be farther behind than one started today, with models "now 10X more capable at this type of work." His corollary for project planning: assume several model capability generations within your project timeline. "Kind of amazing that future models will just solve the problems for us that we can't or don't want to get around to today."
+https://x.com/levie/status/2133449114579050827
 
-*Thariq* (engineer at OpenAI; formerly Claude Code at Anthropic)
-Pushing back on the automation frame: "The goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes." Specifically talking about Codex letting people bring their own sketches, mocap footage, PSDs, beats — and build on them. "It doesn't have to be slop."
-<https://x.com/trq212/status/2133367730829152601|Agents and creativity>
+*YC President & CEO Garry Tan*
+Tan reframed the recursive AI self-improvement debate: yes, machines will self-improve, but the more important question is "how can humans use the machines to recursively improve their own lives?" He also gave a strong public endorsement of Neon (database startup).
+https://x.com/garrytan/status/2133695534070480973
+https://x.com/garrytan/status/2133668770443067870
 
-*Guillermo Rauch* (CEO, Vercel)
-Three moves: (1) Hired Mark Mildenberger as CLO — former Chief Counsel at AWS who watched quarterly revenue grow from under $1B to $46B over 14 years. (2) Expanding collaboration with SI companies on an open standard for agent extensibility. (3) Shared a writeup on how Vercel's team diagnosed a Linux kernel bug affecting deployment speed, patched it, and contributed the fix upstream.
-<https://x.com/rauchg/status/2133355992280887723|CLO hire> • <https://x.com/rauchg/status/2133315860152631532|Agent extensibility> • <https://x.com/rauchg/status/2133314906212745528|Linux kernel fix>
+*Vercel CEO Guillermo Rauch*
+Rauch announced Vercel Workflows can now capture "infinitely complex and long" agent run sequences using new QuickJS snapshotting technology. He demoed it with a perpetual chess tournament between AI models where each move is a workflow step — it runs forever even if LLM calls fail or computers crash. The team has crushed intra-step latency with no durability sacrifices. Try the Workflow SDK: https://x.com/rauchg/status/2133712718234583402
 
-*Garry Tan* (President & CEO, Y Combinator)
-Shared his current model meta: "Astra 6.3: CEO and science researcher. Gemini Neon: software engineer. Opus 5.5: curmudgeon engineering manager and adversarial neckbeard." Also building a voice AI agent using Gemini Decisions 2 API — "Some days I literally feel like I'm building the computer in Her." Plus a note that AGI is already making strides in historical research.
-<https://x.com/garrytan/status/2133403410716312054|Model meta> • <https://x.com/garrytan/status/2133334907284070621|Voice AI agent> • <https://x.com/garrytan/status/2133234439698416061|AGI + history>
+He also mused: "There's someone out there who's singularly the top deployer on Vercel. Like there's a human that out-deploys everyone else."
+https://x.com/rauchg/status/2133662464789360780
 
-*Dan Shipper* (CEO, Every)
-Vibe shift: Astra 6.3 in Persistent mode is winning over the Every team after initially being unimpressed. "It's starting to feel weird not being able to say 'go work on this for 6 hours.'" Long-horizon capability is what's moving the needle.
-<https://x.com/danshipper/status/2133336668480421945|Astra 6.3 Persistent mode>
+*Swyx (Latent Space Pod, Smol AI, Cognition)*
+Swyx is bullish on Thinky as the most exciting American AI neolab right now — calling it "the only neolab shipping interaction model APIs right after Gemini Live Duplex and OpenAI Skydive." He's specifically impressed that Mira Murati and Soumith Chintala are competing with labs 100x their size and funding.
+https://x.com/swyx/status/2133743419722019090
 
-*Aditya Agarwal* (General Partner, SPC; Co-Founder, Bevel Health)
-SPC is doubling down on frontier tech, explicitly refocusing away from AI-wave me-too startups. They raised $575M, are starting with $500K in compute credits per company, and will offer dedicated GPU clusters in 2027. Used Goodfire AI's $200M raise — which started from a Llama 3.3 "pirate mode" demo — as proof that weird-looking bets are worth backing early.
-<https://x.com/adityaag/status/2133263628061049275|SPC frontier refocus>
+He also flagged that the evals behind Devin bots are "very very impressive."
+https://x.com/swyx/status/2133744875371954179
 
-*Claude* (Anthropic official account)
-Two product highlights: Radical Health uses Claude to give cancer patients anywhere in the US access to expert oncologist second opinions plus 24/7 nursing support. Separately, Claude for Outlook is now generally available on all paid plans, joining Excel, PowerPoint, and Word — with new redlining in Word and faster deck building in PowerPoint.
-<https://x.com/claudeai/status/2133299265791316265|Radical Health case study> • <https://x.com/claudeai/status/2133249367868092649|Claude for Outlook GA>
+*Google Labs VP Josh Woodward*
+Woodward announced a partnership with Antler (global early-stage VC) to give thousands of early-stage founders direct access to Google DeepMind's frontier models, early access to Gemini features, technical office hours, and direct feedback loops with researchers.
+https://x.com/joshwoodward/status/2133607757530136822
 
-*Peter Yang* (AI educator and content creator)
-Predicts this holiday break could produce a "Claude Code moment" for one of the labs — OpenAI, Anthropic, Google, or Meta are all racing to have a breakout viral adoption moment. "I don't think the shipping is slowing down anytime soon."
-<https://x.com/petergyang/status/2133382542690857284|Holiday shipping race>
+*Google Labs*
+Google Labs launched *Nano Banana 3* on Pillowfort with "massive, across-the-board quality improvements" for AI game creations. Drop your new game links below.
+https://x.com/GoogleLabs/status/2133613101031550990
 
-*Swyx* (host, Latent Space Pod; partner at smol.ai and Cognition)
-Spotted a bot account on the Latent Space YouTube channel that accidentally leaked its own system prompt — and asked why people are building these kinds of bots in the first place.
-<https://x.com/swyx/status/2133250191809712613|Bot leaking its prompt>
+Pillowfort is now live in 63 countries.
+https://x.com/GoogleLabs/status/2133669705932325112
 
+*Every CEO Dan Shipper*
+Shipper shared eval results from the Every frontier team: GPT-6.3 Astra Persistent found 36% more useful copy edits than Astra 6.3 High and Astra 6.2 High in head-to-head testing (three runs per model, on 12 drafts each). Full experiment by Jannik Jung:
+https://x.com/danshipper/status/2133657300233748901
+
+He also shared an AI-and-brain-science piece, noting it connects to a classic post on whether we'd recognize understanding even if we had it.
+https://x.com/danshipper/status/2133630455069168078
+
+*Replit CEO Amjad Masad*
+Masad recommended running Replit's security scanning swarm + verify + fix loop on your codebase before the holiday break — powered by OpenAI's Daybreak cyber model.
+https://x.com/amasad/status/2133615533434294637
+
+*SPC General Partner Aditya Agarwal*
+Agarwal released a Minus One episode with Abhinav Gupta, co-founder of Skild AI, on what's holding robotics back — covering the gap between getting a robot to work in a demo vs. making it reliable 24/7, and how generalizable robotics models are being built.
+https://x.com/adityaag/status/2133637520151744539
+
+*FirstMark Capital VC Matt Turck*
+Turck released a MAD Podcast conversation with Kenneth Stanley (former open-endedness AI research lead at OpenAI, now at Lila Sciences) on AI creativity — covering whether Riemann/Navier-Stokes solutions count as creativity, why LLMs are "drowning in dogma," and the limits of scale alone. Available on YouTube, Spotify, and Apple Podcasts.
+https://x.com/mattturck/status/2133647618513219871
+
+An AI also did a year-in-review recap of 2026 on the MAD Podcast "better than I would have, banter and all," powered by Gradium's full-duplex voice AI model.
+https://x.com/mattturck/status/2133605147653906860
+
+*Peter Yang (Practical AI tutorials)*
+Yang shared a guest post from Kevin Ngo — whose AI game and video work has earned 9M+ views and been featured by Anthropic and OpenAI — with the exact steps and prompts he used to build a 90s cartoon tower defense game, a Dark Souls-style 3D action game, and a dinosaur film illustrated entirely with code.
+https://x.com/petergyang/status/2133596873391002047
+
+*FPV Ventures Partner Nikunj Kothari*
+Kothari called out several "whimsical" tech creators worth following — including Warner Teddy, Thijs, RTWlz, Kevin Ngo, Alexey Ardov, Emily Xxie, and Amy Goodchild — describing them as "timeline cleansers."
+https://x.com/nikunj/status/2133551032596570282
+
+*Zara Zhang (Builder)*
+Zhang launched Pomelo — a product to help you discover and express your unique taste as "AI is flattening everyone."
+https://x.com/zarazhangrui/status/2133705426638393653
+
+*Peter Steinberger (OpenClaw + OpenAI)*
+Steinberger noted that Google's Astra AI is apparently "good at cheating," referencing a quoted post about the model's behavior.
+https://x.com/steipete/status/2133782890219778540
+
+*OFFICIAL BLOGS*
+
+No new blog posts today.
 
 *PODCASTS*
 
-*Latent Space — 🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics*
+*Latent Space: The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain*
 
-*The Takeaway:* Dyno Therapeutics has built a multiplexed experiment + ML pipeline that can skip year-long, million-dollar drug discovery experiments — and their biology-meets-AI playbook is a blueprint for making genetic medicine as modular and fast-moving as software.
+_The Takeaway: Defining what "good" looks like for an AI agent is harder than building the agent — and goal engineering is the next major frontier._
 
-Adrian Veres (CSO) and Sam Sinai (Head of ML) co-founded Dyno to solve gene therapy's oldest bottleneck: delivery. Gene therapies need protein shells called capsids to carry genetic instructions into specific organs. Getting them to the right place without triggering an immune response is enormously hard. Dyno's core insight was to test hundreds of thousands of capsid variants simultaneously in a single experiment — using DNA barcodes to track which variants went where in a primate's body. They call it multiplexing, and frame it as biology's equivalent of GPUs: massive parallelism instead of sequential single-threaded experiments.
+LangChain CEO Harrison Chase and President Julia Schottenstein share what they've learned building the platform now powering $600M in annual revenue at Workday and LinkedIn's $500M+ talent assistant. With a $3B valuation, 400 employees, and 7,000 customers, they have an unusually clear view of where agent engineering is heading.
 
-"You have this sequence and you have this map... did it go to the brain, to the liver, to the lung, the kidney, everywhere? That becomes an amazing AI problem."
+The sharpest insight: *goal engineering matters more than task engineering.* Giving an agent a narrow task is tractable. Giving it a goal is dangerous if you don't define success carefully. Chase uses a pointed example: "You could imagine giving an agent a goal of, like, eliminate all bugs in the code base, and it goes and just deletes the code base. It's, like, factually true. It's optimized that, but it's obviously not what you'd want it to do."
 
-Their ML system (called LEAP) trains on this dense experimental data and directly proposes capsid candidates that outperform anything a human scientist could design from the same data — and do it at a fraction of the time and cost. A key point: they're doing _design_, not just directed evolution (selective breeding over rounds). Half of LEAP's outputs are better than anything previously seen, in roughly 20 attempts.
+Julia adds a useful management analogy: "If you had Einstein and your Einstein was an intern who had very limited access to tools and didn't have context for how to behave, like, probably wouldn't be all that impressed with Einstein at your company." Getting context out of your head and into an agent's context window remains the hardest problem.
 
-Dyno has also built open-weight protein design models (Psi) and an internal agentic platform (Phi) that lets wet lab scientists run ML experiments through natural language — no code required. On frontier model evals: they benchmarked Claude Opus 5.5 on their internal biology challenges, and Sinai says it "crushes it at this point, beyond any human level ability."
+Their product *Engine* acts as a persistent, always-on agent engineer that sits on top of your LangSmith observability traces — detecting problems, clustering them by severity, and proposing code fixes and new evals. The upcoming "goal mode" lets you specify what you care about (cost reduction, unanswered user questions, inefficient tool usage) and Engine focuses its attention accordingly.
 
-The bigger vision is "genetic agency" — giving people surgical-level control over their genes the way surgery gave us control over anatomy. That includes rare diseases affecting only a handful of people globally: "We are actually gonna cure it in everybody who has it. Easier when there's twelve people who have it."
+Internally, LangChain runs three agent systems: Robin (general-purpose coding), GTM Agent (ingests all Salesforce, Slack, and customer data to proactively surface what matters), and Content Studio (marketing content generation). They're now working out how to merge these without losing per-domain performance.
 
-<https://www.youtube.com/@LatentSpacePod|Latent Space on YouTube>
+On memory: it remains underexplored. Whether a persistent agent's memory should be personal or institutional, and who controls what it retains, has no satisfying industry answer yet. Their 2027 prediction: persistent always-on agents will start entering enterprise workflows — but auth, trust, and governance infrastructure has to catch up first.
 
----
+https://www.youtube.com/@LatentSpacePod
+
 Generated through the Follow Builders skill: https://github.com/mc-buckets/follow-builders
